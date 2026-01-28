@@ -1,5 +1,5 @@
 [project]
-name = "mcp-task-orchestrator"
+name = "iflow-mcp_echoingvesper_mcp-task-orchestrator"
 version = "2.0.0"
 description = "MCP Task Orchestrator - A task management and orchestration server for the Model Context Protocol"
 readme = "README.md"
